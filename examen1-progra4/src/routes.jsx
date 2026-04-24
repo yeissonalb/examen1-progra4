@@ -6,7 +6,7 @@ import {
 } from "@tanstack/react-router";
 
 
-import Navbar from "./Components/Navbar";
+import Navbar from "./Components/Nabvar";
 import Footer from "./Components/Footer";
 import Home from "./Components/Home";
 import CarParts from "./Components/CarParts";
