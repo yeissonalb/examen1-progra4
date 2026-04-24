@@ -4,7 +4,7 @@ export default function Navbar() {
   return (
     <nav>
       <Link to="/">Home</Link> |{" "}
-      <Link to="/carparts">Repuestos</Link>
+      <Link to="/CarParts">Repuestos</Link>
     </nav>
   );
 }

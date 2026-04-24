@@ -1,16 +1,33 @@
 import {
   createRootRoute,
   createRoute,
-  createRouter
+  createRouter,
+  Outlet,
 } from "@tanstack/react-router";
 
-import App from "./App";
-import Home from "./pages/Home";
-import CarParts from "./pages/CarParts";
+
+import Navbar from "./Components/Navbar";
+import Footer from "./Components/Footer";
+import Home from "./Components/Home";
+import CarParts from "./Components/CarParts";
+
 
 const rootRoute = createRootRoute({
-  component: App,
+  component: function RootLayout() {
+    return (
+      <>
+        <Navbar />
+
+        <div>
+          <Outlet />
+        </div>
+
+        <Footer />
+      </>
+    );
+  },
 });
+
 
 const homeRoute = createRoute({
   getParentRoute: () => rootRoute,
@@ -18,16 +35,19 @@ const homeRoute = createRoute({
   component: Home,
 });
 
+
 const carPartsRoute = createRoute({
   getParentRoute: () => rootRoute,
   path: "/carparts",
   component: CarParts,
 });
 
+
 const routeTree = rootRoute.addChildren([
   homeRoute,
   carPartsRoute,
 ]);
+
 
 export const router = createRouter({
   routeTree,

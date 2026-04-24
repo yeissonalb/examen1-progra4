@@ -1,6 +1,6 @@
 import { Outlet } from "@tanstack/react-router";
-import Navbar from "./components/Navbar";
-import Footer from "./components/Footer";
+import Navbar from "./Components/Navbar";
+import Footer from "./Components/Footer";
 import './App.css';
 
 function App() {
