@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react'
-
+import "./style.css"
 const CarParts = () => {
     const [parts, setParts] = useState([])
     const [visibleCount, setVisibleCount] = useState(10)
